@@ -1,0 +1,28 @@
+{
+  "id": "gen-1741744633-0yPh4Q5WS5BfJd4TPwmt",
+  "provider": "Nineteen",
+  "model": "sophosympatheia/rogue-rose-103b-v0.2",
+  "object": "chat.completion",
+  "created": 1741744633,
+  "choices": [
+    {
+      "logprobs": {
+        "content": [],
+        "refusal": []
+      },
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Alright, listen up, pal. I've got the world's most suspicious lemonade stand, and you're officially invited to be the taste-tester. First off, the secret ingredient is optimism. Second, the lemonade is mostly lemon. Third, if you buy two cups, I'll throw in a free joke. Why did the lemon go to therapy? It had too much pulp in its life. So, what do you say? One cup of questionable lemonade, and we both pretend this was a brilliant business decision.",
+        "refusal": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 454,
+    "total_tokens": 522
+  }
+}

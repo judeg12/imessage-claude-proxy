@@ -1,0 +1,24 @@
+Example of tool use set to "any" mode if no tools matched
+
+USER
+"why are pandas black and white?"
+
+
+RESPONSE
+"I apologize, but I don't have access to tools that can answer questions about pandas or animal biology. The available tools are focused on goal-setting, progress tracking, and maintaining focus. I can help you with:
+
+- Setting and tracking personal goals
+- Turning on focus mode for tasks
+- Reviewing progress on goals
+- Getting reminders about goal importance
+
+Is there something related to these topics I can help you with?"
+
+*prompt tests run in the Anthropic Workbench*
+
+Basic test cases 
+      "this sucks, why am I working on my side hustle again?",
+      "hows my progress for the workout goal going?",
+      "Pause checkins for now. I'm going to focus on work for a while.",
+      "turn on focus mode till 6pm",
+      "I hope to spend 12+ hours per week on my side project creating a usable product, so that I can lean. If I at least try, I won't look back and feel as though I let oppurtune potential slip by. ",

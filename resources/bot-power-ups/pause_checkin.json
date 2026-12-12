@@ -1,0 +1,16 @@
+{
+  "name": "pause_checkin",
+  "description": "pause the routine checkin done by my coach or stop checkins indefinitetly for a given goal name; ex pause my workout goal",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "goal_name": {
+        "type": "string",
+        "description": "The name of the goal, ex: workout"
+      }
+    },
+    "required": [
+      "goal_name"
+    ]
+  }
+}

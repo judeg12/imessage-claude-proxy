@@ -1,0 +1,16 @@
+{
+  "name": "remind_purpose",
+  "description": "state why achieving the a goal is worthwhile by explaining the consequences of not striving towards goal",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "goal": {
+        "type": "string",
+        "description": "The name of the goal, ex: workout 3 times a week"
+      }
+    },
+    "required": [
+      "goal"
+    ]
+  }
+}

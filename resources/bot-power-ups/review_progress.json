@@ -1,0 +1,21 @@
+{
+  "name": "review_progress",
+  "description": "review/recap/analyze progress made on a goal so far given the goal ID",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "goal_name": {
+        "type": "string",
+        "description": "the goal name"
+      },
+      "weeks_to_review": {
+        "type": "number",
+        "description": "number of weeks the user wants to review or recap their goal for",
+        "_comment": "do not ask not provided!"
+      }
+    },
+    "required": [
+      "goal_name"
+    ]
+  }
+}

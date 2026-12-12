@@ -1,0 +1,25 @@
+{
+  "name": "create_goal",
+  "description": "summarize the goal into 1-5 words",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "goal_name": {
+        "type": "string",
+        "description": "the name of the goal"
+      },
+      "goal_purpose": {
+        "type": "string",
+        "description": "why the goal is worth pursuing"
+      },
+      "negative_consequence": {
+        "type": "string",
+        "description": "how not pursing a goal will cause regrets, shame, or reduce fulfillment in life"
+      }
+    },
+    "required": [
+      "goal_name",
+      "goal_purpose"
+    ]
+  }
+}
